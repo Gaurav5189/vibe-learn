@@ -25,6 +25,8 @@
 ```
 Java Application → JDBC API → JDBC Driver Manager → JDBC Driver → Database
 ```
+<img width="660" height="472" alt="image" src="https://github.com/user-attachments/assets/e59b00e9-1209-4e59-b5e7-35fa61c6dcbc" />
+
 
 ### 1.2 JDBC Driver Types
 | Type | Name | How it works | Notes |
